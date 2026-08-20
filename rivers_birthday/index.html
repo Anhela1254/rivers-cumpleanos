@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09060f" />
+  <meta name="description" content="Una página de cumpleaños hecha con cariño para Rivers." />
+  <title>Feliz cumpleaños, Rivers 💜</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Inicio">
+      <span class="brand-dot"></span>
+      RIVERS / 20.08
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#rivers">Rivers</a>
+      <a href="#velada">La Velada</a>
+      <a href="#mensaje">Mensaje</a>
+      <a href="#la-elegida">La Elegida</a>
+      <a href="#videos">Edits</a>
+    </nav>
+    <a class="social-link" href="https://www.instagram.com/samyrivera/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="rivers">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">20 DE AGOSTO · UNA FECHA PARA CELEBRARTE</p>
+        <h1>
+          FELIZ<br>
+          <span>CUMPLE</span><br>
+          RIVERS.
+        </h1>
+        <p class="hero-lead">
+          Para alguien que ha hecho reír, emocionar y acompañar a miles de personas.
+          Hoy esta pequeña parte de internet es solo para ti.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mensaje">Leer mi mensaje</a>
+          <a class="btn btn-ghost" href="#videos">Ver edits ↓</a>
+        </div>
+
+        <div class="countdown-card" aria-live="polite">
+          <div>
+            <span class="countdown-label">FALTAN</span>
+            <strong id="countdown">Cargando…</strong>
+          </div>
+          <span class="countdown-mini">para el 20 de agosto</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="portrait-frame">
+          <!-- IMAGEN PRINCIPAL: cambia solamente la ruta de src por tu fotografía -->
+          <img
+            src="images/rivers-principal.jfif"
+            alt="Imagen principal de Rivers"
+            loading="eager"
+            onerror="this.onerror=null; this.src='images/placeholder-principal.svg';"
+          />
+          <div class="portrait-overlay"></div>
+          <div class="portrait-badge">28<br><small>vueltas al sol</small></div>
+          <div class="portrait-caption">STREAMER · CREADORA · FIGHTER</div>
+        </div>
+        <div class="floating-note note-a">💜 chingona</div>
+        <div class="floating-note note-b">México presente 🇲🇽</div>
+      </div>
+    </section>
+
+    <section class="manifesto section-shell reveal">
+      <div class="manifesto-number">01</div>
+      <div class="manifesto-copy">
+        <p class="eyebrow">NO ES SOLO UN CUMPLEAÑOS</p>
+        <h2>Es celebrar a alguien que convirtió su manera de ser en compañía.</h2>
+      </div>
+      <p class="manifesto-text">
+        Entre streams, risas, momentos caóticos, fútbol, retos y un ring de boxeo,
+        has construido algo que va mucho más allá de una pantalla: recuerdos que la gente se lleva consigo.
+      </p>
+    </section>
+
+    <section class="velada section-shell" id="velada">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 · LA VELADA DEL AÑO VI</p>
+        <h2>El resultado fue una cifra.<br><em>Lo que hiciste fue enorme.</em></h2>
+      </div>
+
+      <div class="velada-grid">
+        <article class="velada-photo reveal">
+          <img
+            src="https://blob.xevt.com/images/2026/07/25/7334c2fe-d0df-41a8-bd2e-61ac61bc819a-c1d28b2e-focus-min0.04-0.14-856-514.webp"
+            alt="Rivers con guantes de boxeo en el ring"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="ring-label">RIVERS · LA VELADA VI</div>
+        </article>
+
+        <article class="velada-card reveal delay-1">
+          <span class="big-quote">“</span>
+          <h3>Qué chingona eres, Rivers.</h3>
+          <p>
+            Volver a entrenar, exponerte frente a un estadio, aguantar la presión, subir al ring y darlo todo requiere una fuerza que no cabe en un marcador.
+          </p>
+          <p>
+            La Velada VI terminó con victoria de RoRo por decisión unánime, sí. Pero para quienes te admiramos, también dejó algo más importante: verte competir de frente, sin esconderte y con el orgullo de representar a México.
+          </p>
+          <div class="velada-tags">
+            <span>DISCIPLINA</span>
+            <span>VALOR</span>
+            <span>CORAZÓN</span>
+            <span>RIVERS</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="poster-strip reveal">
+        <img
+          src="https://i.blogs.es/9f02e4/la-velada-ano-rivers-roro/1366_2000.jpeg"
+          alt="Póster de Rivers versus RoRo en La Velada del Año VI"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        />
+        <div class="poster-copy">
+          <span>25 JUL 2026</span>
+          <strong>RIVERS VS RORO</strong>
+          <p>Una noche que mostró otra versión de ti: disciplinada, valiente y dispuesta a salir de tu zona de confort.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section section-shell" id="mensaje">
+      <div class="letter-side reveal">
+        <p class="eyebrow">03 · ALGO QUE QUIZÁ NUNCA SEPAS</p>
+        <h2>Gracias por estar, incluso sin saber que estabas.</h2>
+        <div class="heart-line" aria-hidden="true">♥</div>
+      </div>
+
+      <article class="letter reveal delay-1">
+        <p>Rivers,</p>
+        <p>
+          puede que este mensaje nunca llegue a ti, pero quería dejarlo escrito. Durante una etapa muy difícil de mi vida, en mi proceso con la depresión, tus streams, tus videos, tus bromas y tu forma tan auténtica de ser se convirtieron en una compañía que significó muchísimo para mí.
+        </p>
+        <p>
+          Hubo días en los que sonreír costaba, en los que todo se sentía pesado. Y sin conocerme, lograste regalarme momentos para desconectarme, reírme y sentir que el día podía ser un poquito más ligero. Tal vez para ti era solamente prender cámara y ser tú; para mí, algunas veces, era justo el respiro que necesitaba.
+        </p>
+        <p>
+          No quiero decir que una persona en internet pueda arreglarlo todo. Pero sí quiero agradecerte porque, en una parte de ese proceso, fuiste una luz, una distracción bonita y una razón para seguir buscando momentos buenos.
+        </p>
+        <p>
+          Gracias por tu humor, por tus ocurrencias, por tu energía, por mostrar también tus días difíciles y por seguir intentando cosas nuevas aunque den miedo. Gracias por acompañarme sin saberlo y por ayudarme más de lo que probablemente imaginas.
+        </p>
+        <p class="letter-highlight">
+          Espero que este 20 de agosto recibas una pequeña parte de todo lo bueno que tú has provocado en otras personas.
+        </p>
+        <p>
+          Feliz cumpleaños, Rivers. Que vengan más streams, más locuras, más metas, más risas y, sobre todo, muchos días en los que tú también te sientas acompañada.
+        </p>
+        <p class="signature">Con muchísimo cariño,<br><span>un fan agradecido 💜</span></p>
+      </article>
+    </section>
+
+
+    <section class="chosen-section section-shell" id="la-elegida">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 · UN JUEGO HECHO PARA TI</p>
+        <h2>LA ELEGIDA.<br><em>Una idea que nació pensando en Rivers.</em></h2>
+      </div>
+
+      <div class="chosen-grid">
+        <article class="chosen-image-card reveal">
+          <!-- IMAGEN DE LA ELEGIDA: cambia la ruta de src por la captura/portada real del juego -->
+          <img
+            src="images/la-elegida.png"
+            alt="Portada o captura del juego La Elegida"
+            loading="lazy"
+            onerror="this.onerror=null; this.src='images/placeholder-la-elegida.svg';"
+          />
+          <div class="chosen-image-overlay"></div>
+          <div class="chosen-image-label">PROYECTO · LA ELEGIDA</div>
+        </article>
+
+        <article class="chosen-copy reveal delay-1">
+          <span class="chosen-kicker">UNA PEQUEÑA LOCURA HECHA CON CARIÑO</span>
+          <h3>Hasta un juego terminó llevando un poquito de tu energía.</h3>
+          <p>
+            En algún momento quise convertir toda esa admiración en algo diferente: un juego llamado <strong>La Elegida</strong>.
+            Una experiencia con estética arcade y fantasía, creada como otro pequeño homenaje a tu personalidad, tu fuerza y esa forma tuya de hacer que todo se sienta más divertido.
+          </p>
+          <p>
+            Tal vez sea solo código, imágenes y una idea loca, pero para mí representa algo sencillo: cuando alguien te inspira, uno termina creando cosas que antes ni siquiera imaginaba hacer.
+          </p>
+          <div class="chosen-quote">
+            <span>“</span>
+            <p>Hay personas que inspiran una sonrisa. Otras inspiran proyectos enteros.</p>
+          </div>
+          <div class="chosen-tags">
+            <span>ARCADE</span>
+            <span>FANTASÍA</span>
+            <span>RIVERS</span>
+            <span>LA ELEGIDA</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="videos-section section-shell" id="videos">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 · SEIS EDITS PARA CELEBRARTE</p>
+        <h2>Press play.<br><em>This is your moment.</em></h2>
+        <p class="section-subtitle">Videos compartidos especialmente para esta página. El reproductor se carga directamente desde TikTok.</p>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card reveal">
+          <div class="video-index">01</div>
+          <iframe src="https://www.tiktok.com/player/v1/7651772910859848981?controls=1&autoplay=0&loop=1&description=0&music_info=0" allow="fullscreen" loading="lazy" title="TikTok edit 1 de Rivers"></iframe>
+          <a href="https://www.tiktok.com/@ggsnszy/video/7651772910859848981?q=rivers%20%20edts&t=1787185504414" target="_blank" rel="noopener noreferrer">Abrir en TikTok ↗</a>
+        </article>
+
+        <article class="video-card reveal delay-1">
+          <div class="video-index">02</div>
+          <iframe src="https://www.tiktok.com/player/v1/7674736794130271495?controls=1&autoplay=0&loop=1&description=0&music_info=0" allow="fullscreen" loading="lazy" title="TikTok edit 2 de Rivers"></iframe>
+          <a href="https://www.tiktok.com/@rivart_gg/video/7674736794130271495?q=rivers%20%20edts&t=1787185504414" target="_blank" rel="noopener noreferrer">Abrir en TikTok ↗</a>
+        </article>
+
+        <article class="video-card reveal delay-2">
+          <div class="video-index">03</div>
+          <iframe src="https://www.tiktok.com/player/v1/7277995169847184645?controls=1&autoplay=0&loop=1&description=0&music_info=0" allow="fullscreen" loading="lazy" title="TikTok edit 3 de Rivers"></iframe>
+          <a href="https://www.tiktok.com/@maar.ggarccia/video/7277995169847184645?q=rivers%20%20edts&t=1787185504414" target="_blank" rel="noopener noreferrer">Abrir en TikTok ↗</a>
+        </article>
+
+        <article class="video-card reveal">
+          <div class="video-index">04</div>
+          <iframe src="https://www.tiktok.com/player/v1/7626081700879142164?controls=1&autoplay=0&loop=1&description=0&music_info=0" allow="fullscreen" loading="lazy" title="TikTok edit 4 de Rivers"></iframe>
+          <a href="https://www.tiktok.com/@monfleuurr/video/7626081700879142164?q=rivers%20%20edts&t=1787185504414" target="_blank" rel="noopener noreferrer">Abrir en TikTok ↗</a>
+        </article>
+
+        <article class="video-card reveal delay-1">
+          <div class="video-index">05</div>
+          <iframe src="https://www.tiktok.com/player/v1/7665981432883432724?controls=1&autoplay=0&loop=1&description=0&music_info=0" allow="fullscreen" loading="lazy" title="TikTok edit 5 de Rivers"></iframe>
+          <a href="https://www.tiktok.com/@tswiftgg/video/7665981432883432724?q=rivers%20%20edts&t=1787185504414" target="_blank" rel="noopener noreferrer">Abrir en TikTok ↗</a>
+        </article>
+
+        <article class="video-card reveal delay-2">
+          <div class="video-index">06</div>
+          <iframe src="https://www.tiktok.com/player/v1/7649838915217526036?controls=1&autoplay=0&loop=1&description=0&music_info=0" allow="fullscreen" loading="lazy" title="TikTok edit 6 de Rivers"></iframe>
+          <a href="https://www.tiktok.com/@riveen.gg/video/7649838915217526036?q=rivers%20%20edts&t=1787185504414" target="_blank" rel="noopener noreferrer">Abrir en TikTok ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 · RIVERS ENERGY</p>
+        <h2>Una galería para una persona<br><em>imposible de poner en una sola foto.</em></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-tall reveal">
+          <img
+            src="https://img.asmedia.epimg.net/resizer/v2/DSU4VML5O5G6JIRMYB5RZ5LZGI.jpeg?auth=a9fe92a385741d7027c8d589b431a85a5b05e88d1a753c6ac8a3de35fe827a8f&height=1104&smart=true&width=1472"
+            alt="Retrato de Rivers con chaqueta roja y negra"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <figcaption>ICON ENERGY</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal delay-1">
+          <img
+            src="https://los40.com/resizer/v2/RX5C2LRYTFCFPMHYO5E2SG45OI.png?auth=c13e95a634262f3f1a20f9cdfcb052acb22f4a7a01b9669da670c6fa78b0975a&focal=948%2C413&height=544&quality=70&width=1200"
+            alt="Rivers en material promocional de La Velada del Año VI"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <figcaption>FIGHT MODE</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal delay-2">
+          <img
+            src="https://www.publinews.gt/resizer/v2/A4J7OAV45NHLJIKNO52BQ5WLEQ.png?auth=f099a2310d49f16e3b209d41004dca21c69b7b1e82ebbbc088737fd4b56c5259&height=1046&smart=true&width=1860"
+            alt="Momento del pesaje de Rivers y RoRo"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <figcaption>READY</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="birthday-finale section-shell reveal">
+      <p class="eyebrow">07 · PARA TERMINAR</p>
+      <h2>28 años.<br>Millones de recuerdos.<br><span>Y todavía falta lo mejor.</span></h2>
+      <button class="celebrate-btn" id="celebrateBtn" type="button">LANZAR CONFETI ✦</button>
+      <p class="final-note">Feliz 20 de agosto, Rivers. 💜</p>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <div>
+      <strong>HECHO CON CARIÑO PARA RIVERS</strong>
+      <span>20 · 08 · 2026</span>
+    </div>
+    <a href="https://www.instagram.com/samyrivera/" target="_blank" rel="noopener noreferrer">@samyrivera ↗</a>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+
+  <div id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

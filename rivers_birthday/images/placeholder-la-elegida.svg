@@ -1,0 +1,13 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1200" gradientUnits="userSpaceOnUse"><stop stop-color="#2D1740"/><stop offset="0.55" stop-color="#100818"/><stop offset="1" stop-color="#07050B"/></linearGradient>
+<radialGradient id="gold"><stop stop-color="#E6BE4F" stop-opacity=".26"/><stop offset="1" stop-color="#E6BE4F" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="1200" fill="url(#bg)"/>
+<circle cx="800" cy="320" r="520" fill="url(#gold)"/>
+<path d="M800 205L858 380L1040 382L893 490L947 666L800 560L653 666L707 490L560 382L742 380L800 205Z" stroke="#E6BE4F" stroke-opacity=".6" stroke-width="5"/>
+<text x="800" y="790" text-anchor="middle" fill="#E6BE4F" font-family="Georgia" font-size="118" font-weight="700">LA ELEGIDA</text>
+<text x="800" y="865" text-anchor="middle" fill="#EEE6F2" font-family="Arial" font-size="36" letter-spacing="8">ARCADE · FANTASÍA · RIVERS</text>
+<text x="800" y="980" text-anchor="middle" fill="#AFA2B8" font-family="Arial" font-size="30">Coloca aquí la captura o portada real del juego</text>
+<text x="800" y="1035" text-anchor="middle" fill="#E6BE4F" font-family="Arial" font-size="26">images/la-elegida.png</text>
+</svg>
